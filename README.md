@@ -1,7 +1,11 @@
 ## Hi there 👋
 
 # 💫 About Me:
- I am in adani university and i love data analysis , machine learning which ik , and i am learning gen ai nd agentic ai<br>i want internships in any of these, i have made ml nd data analysis projects in power bi <br>ik sql , python with all necessary lib , and powerbi , scikit learn , i alson know dsa in java with oops<br>ik C language basic , im learning fast api for ml
+👋 Hi, I’m Shelja
+
+I’m a Computer Science student at Adani University with a strong interest in Machine Learning, Data Analysis, and Generative AI. I enjoy working on real-world problems, building data-driven solutions, and exploring how intelligent systems can be applied in practical settings.
+
+I spend most of my time learning, experimenting, and building projects in these areas, and I’m always open to opportunities that allow me to grow through real-world problem solving.
 
 
 ## 🌐 Socials:
